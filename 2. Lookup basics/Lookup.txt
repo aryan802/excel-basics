@@ -1,0 +1,17 @@
+search for id in records
+
+=vlookup(to search, table range, col index (1,2,3...), FALSE (exact match))
+looks for values in leftmost column, and selected column
+(its dynamic, changes with to search value)
+for vertical data
+
+=hlookup
+horizontal data
+similar syntax
+
+
+limitation 
+lookup should be in leftmost column
+
+=xlookup(to search, table range,lookup array, find array)
+

@@ -1,0 +1,9 @@
+=if(test(eg - c3>20), "Yes", "NO")  -> Yes if true ,else false
++ and drag to propagate
+
+conditional rules -> can color cells,
+
+
+
+
+

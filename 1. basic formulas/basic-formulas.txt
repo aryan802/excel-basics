@@ -1,0 +1,27 @@
+sum:
+=sum(from-cell-select : to-cell-select)
+alt =   shortcut
+copy paste or bottom right '+' propagate
+
+
+subtract
+=from-cell-select - to-cell-select
+copy paste or bottom right '+' propagate
+
+multiplication
+=from-cell-select * to-cell-select
+copy paste or bottom right '+' propagate
+
+divide
+=from-cell-select / to-cell-select
+copy paste or bottom right '+' propagate
+
+percentage
+divide, then '%' format in home tab
+copy paste or bottom right '+' propagate
+
+average
+sum/n
+=average(from:to)
+copy paste or bottom right '+' propagate
+

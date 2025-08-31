@@ -1,0 +1,5 @@
+simple
+=index(to search array,match(value to search, search array,0(exact match)))
+
+2 criteria
+=index(search array ,match(lookup value1, criteria 1 array, 0(exact match),match(lookup value2, criteria 1 array, 0(exact match))
